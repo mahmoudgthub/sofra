@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="docs/PRD.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Sofra.Api/Sofra.Api.csproj" />
+    <Project Path="src/Sofra.Application/Sofra.Application.csproj" />
+    <Project Path="src/Sofra.Domain/Sofra.Domain.csproj" Id="e32c1eaa-730c-4c8e-b689-1570fcdf5875" />
+    <Project Path="src/Sofra.Infrastructure/Sofra.Infrastructure.csproj" Id="180e5b3d-e0c0-42ab-a54a-aaa3abd48e03" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/Sofra.ApplicationTests/Sofra.ApplicationTests.csproj" Id="1fa4a8c0-7e96-4716-9cfc-cd4695b100e2" />
+    <Project Path="test/Sofra.DomainTests/Sofra.DomainTests.csproj" Id="32790099-22c1-41ec-b500-b0b54b395c84" />
+  </Folder>
+</Solution>
